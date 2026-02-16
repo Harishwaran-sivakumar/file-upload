@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<style>
+body { margin: 0; font-family: Arial; background: #f4f6f9; }
+
+.navbar { display: flex; justify-content: center; gap: 20px; padding: 15px; background: #111; }
+
+.navbar a { color: white; text-decoration: none; padding: 10px 20px; background: #333; border-radius: 6px; }
+
+.form-box {
+  width: 320px;
+  margin: 80px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+input { padding: 10px; border-radius: 6px; border: 1px solid #ccc; }
+
+button { padding: 12px; border: none; background: #2563eb; color: white; border-radius: 6px; }
+</style>
+</head>
+
+<body>
+<nav class="navbar">
+  <a href="home.html">Home</a>
+  <a href="login.html">Login</a>
+  <a href="signin.html">Sign In</a>
+  <a href="upload.html">Upload</a>
+</nav>
+
+<div class="form-box">
+  <h2>Login</h2>
+  <form action="upload.html">
+  <input type="text" placeholder="Enter Name" required><br><br>
+  <input type="tel" placeholder="Enter Phone Number" required><br><br>
+  <button onclick="alert('Login Successful')">Login</button><br><br>
+  
+  </form>
+</div>
+</body>
+
+</html>
